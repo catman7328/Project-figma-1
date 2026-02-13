@@ -1,0 +1,685 @@
+/* header */
+header {
+  position: relative; /* desktop */
+  width: 100%;
+}
+header .container {
+  width: 100%;
+  height: 148px;
+  padding-top: 20px;
+  padding-left: 0;
+  padding-right: 0;
+}
+.container .noidung-header {
+  display: flex;
+  justify-content: space-between;
+}
+.container .noidung-header .header-text {
+  font-size: 34px;
+  font-weight: 450;
+}
+.container .noidung-header .header-control ul {
+  display: flex;
+  width: 402px;
+  height: 60px;
+  justify-content: space-evenly;
+  margin-bottom: 0rem;
+  align-items: center;
+  background-color: #ffffff58;
+  border-radius: 9999px;
+  position: fixed;
+  z-index: 1;
+  left: calc(50% - 220px);
+}
+.bars {
+  display: none;
+}
+@media screen and (max-width: 800px) {
+  header .container {
+    background: #fff;
+    margin: 0;
+    max-width: 100%;
+    height: 90px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0px 9px 15px -2px rgba(0, 0, 0, 0.44);
+    -webkit-box-shadow: 0px 9px 15px -2px rgba(0, 0, 0, 0.44);
+    -moz-box-shadow: 0px 9px 15px -2px rgba(0, 0, 0, 0.44);
+    padding: 20px;
+    z-index: 1000;
+    position: fixed;
+  }
+  .container .noidung-header .header-control ul {
+    display: none;
+  }
+  .button-1 {
+    display: none;
+  }
+  .bars {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    cursor: pointer;
+  }
+}
+/* end header */
+/* season 1 */
+.season-1 .container {
+  padding-top: 0;
+}
+.col-12 {
+  padding: 0;
+}
+.row {
+  position: relative;
+  overflow: hidden;
+}
+.season-1 .container h1 {
+  text-align: center;
+  font-size: 120px;
+}
+.season-1 .container .col-12 img:first-of-type {
+  width: 907px;
+  height: 644px;
+  position: absolute;
+  left: 50%;
+  bottom: -143px;
+  transform: translateX(-50%);
+}
+.season-1 .container .col-12 img:last-of-type {
+  display: none;
+}
+.season-1 .container .col-12 .cover-img {
+  width: 100%;
+  height: 362px;
+  background-color: #8e9c78;
+  margin-top: 200px;
+  border-radius: 30px;
+}
+@media screen and (max-width: 1224px) {
+  .season-1 .container h1 {
+    font-size: 110px;
+    padding: 0px;
+  }
+  .season-1 .container .col-12 img:first-of-type {
+    width: 709px;
+    height: auto;
+    bottom: -62px;
+  }
+}
+@media screen and (max-width: 1056px) {
+  .season-1 .container h1 span {
+    display: block;
+  }
+}
+@media screen and (max-width: 800px) {
+  .season-1 .container h1 {
+    font-size: 64px;
+    margin-top: 150px;
+    font-weight: 600;
+  }
+  .season-1 .container .col-12 .cover-img {
+    width: 100%;
+    height: 362px;
+    background-color: #8e9c78;
+    margin-top: 100px;
+    border-radius: 30px;
+  }
+  .season-1 .container h1 span {
+    display: inline;
+  }
+  .season-1 .container .col-12 img:first-of-type {
+    display: none;
+  }
+  .season-1 .container .col-12 img:last-of-type {
+    display: block;
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+    transform: translateX(-50%);
+  }
+}
+@media screen and (max-width: 362px) {
+  .season-1 .container h1 {
+    font-size: 59px;
+    margin-top: 150px;
+    font-weight: 600;
+  }
+  .season-1 .container .col-12 .cover-img {
+    visibility: hidden;
+  }
+}
+/* end season 1 */
+/* season 2 */
+.season-2 .container {
+  padding-top: 0;
+  border-bottom: 2px solid #a9a6a62c;
+}
+
+.season-2 .container .noidung-2 {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+.season-2 .container .noidung-2 .row .col-2 {
+  display: flex;
+  padding: 20px;
+
+  align-items: center;
+}
+.season-2 .container .noidung-2 p {
+  color: var(--color-text-1);
+  margin-bottom: 40px;
+}
+.season-2 .container .noidung-2 img {
+  filter: brightness(20%);
+  text-align: center;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+@media screen and (max-width: 1166px) {
+  .season-2 .container .noidung-2 .row {
+    justify-content: center;
+  }
+  .season-2 .container .noidung-2 .row .col-2 {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+}
+@media screen and (max-width: 988px) {
+  .season-2 .container .noidung-2 .row .col-2 {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+}
+@media screen and (max-width: 812px) {
+  .season-2 .container .noidung-2 .row .col-2 {
+    flex: 0 0 33.33%;
+    max-width: 33.33%;
+  }
+}
+@media screen and (max-width: 564px) {
+  .season-2 .container .noidung-2 p {
+    padding-left: 10px;
+  }
+  .season-2 .container .noidung-2 .row .col-2 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+@media screen and (max-width: 372px) {
+  .season-2 .container .noidung-2 .row .col-2 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* end season 2 */
+/* season 3 */
+
+.season-3 .container {
+  padding-top: 0;
+}
+.season-3 .container .noidung-3 {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+.season-3 .container .noidung-3 h2 {
+  font-size: 50px;
+  margin: 0;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.season-3 .container .noidung-3 p {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin: 0;
+  color: var(--color-text-1);
+}
+@media screen and (max-width: 581px) {
+  .season-3 .container .noidung-3 {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  .season-3 .container .noidung-3 .row .col-12 {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+/* end season 3 */
+/* season 4 */
+
+.season-4 .container .row {
+  display: flex;
+  justify-content: space-between;
+}
+.season-4 .container .row .col-3 {
+  padding: 0;
+  max-width: 23%;
+  height: 250px;
+  border-top: 2px solid #a9a6a62c;
+  padding-top: 40px;
+}
+.season-4 .container .row .col-3 img {
+  margin-bottom: 25px;
+}
+.season-4 .container .row .col-3 h4 {
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+.season-4 .container .row .col-12 img {
+  width: 100%;
+  height: 600px;
+  margin-top: 100px;
+}
+@media screen and (max-width: 1240px) {
+  .season-4 .container .row .col-3 {
+    flex: 0 0 49%;
+    max-width: 49%;
+  }
+}
+@media screen and (max-width: 1000px) {
+  .season-4 .container .row .col-12 img {
+    height: 500px;
+  }
+}
+@media screen and (max-width: 750px) {
+  .season-4 .container .row .col-12 img {
+    height: 450px;
+    margin-top: 10px;
+  }
+  .season-4 .container .row .col-3 {
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 20px;
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 575px) {
+  .season-4 .container .noidung-4 {
+    padding: 0;
+  }
+  .season-4 .container .row .col-12 {
+    overflow-x: auto;
+  }
+  .season-4 .container .row .col-12 img {
+    min-width: 574px;
+  }
+}
+
+/* end season 4 */
+/* season 5 */
+.season-5 .container {
+  padding-bottom: 100px;
+  border-bottom: 2px solid #a9a6a693;
+}
+.season-5 .container .row {
+  margin-top: 150px;
+}
+.season-5 .container .row .col-6 {
+  padding: 0;
+}
+.season-5 .container .row .left h2 {
+  font-size: 50px;
+  margin: 0;
+  padding-top: 50px;
+  padding-bottom: 30px;
+  border-top: 2px solid #a9a6a62c;
+}
+.season-5 .container .row .left .p-first {
+  color: var(--color-text-1);
+  padding-bottom: 40px;
+  border-bottom: 2px solid #a9a6a62c;
+}
+.season-5 .container .row .left ul {
+  margin-bottom: 50px;
+}
+.season-5 .container .row .left ul li {
+  display: flex;
+  border-bottom: 2px solid #a9a6a62c;
+  padding: 5px;
+}
+.season-5 .container .row .left ul li:last-of-type {
+  border: none;
+}
+.season-5 .container .row .left ul li .number {
+  color: var(--color-text-1);
+  font-weight: 650;
+  margin-right: 20px;
+}
+.season-5 .container .row .right img {
+  width: 100%;
+  height: 711px;
+}
+@media screen and (max-width: 1200px) {
+  .season-5 .container .row .col-6 {
+    padding-left: 10px;
+    padding-right: 10px;
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .season-5 .container .row .right {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .season-5 .container .row .left {
+    margin-bottom: 50px;
+  }
+  .season-5 .container .row .right img {
+    height: 700px;
+  }
+}
+@media screen and (max-width: 750px) {
+  .season-5 .container .row .left h2 {
+    font-size: 35px;
+  }
+  .season-5 .container .row .right img {
+    width: 100%;
+    height: 511px;
+  }
+}
+/* end season 5 */
+/* season 6 */
+.season-6 .container .noidung-6 {
+  padding-top: 100px;
+  padding-bottom: 80px;
+  text-align: center;
+}
+.season-6 .container .noidung-6 p:first-child {
+  color: var(--color-text-1);
+  margin-bottom: 30px;
+}
+.season-6 .container .noidung-6 p:last-of-type {
+  color: var(--color-text-1);
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.season-6 .container .noidung-6 .button-2 button {
+  margin-bottom: 100px;
+}
+
+.season-6 .container .noidung-6 .row .cover-col-4 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.season-6 .container .noidung-6 .col-4 {
+  border: 2px solid #a9a6a62c;
+  padding: 40px 0 0 0;
+  border-radius: 20px;
+  max-width: 32.333333%;
+}
+.season-6 .container .noidung-6 li {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #a9a6a634;
+}
+.season-6 .container .noidung-6 li:last-of-type {
+  border: none;
+}
+.season-6 .container .noidung-6 li i {
+  color: var(--color-text-1);
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.season-6 .container .noidung-6 .row h4 {
+  border-bottom: 2px solid #a9a6a693;
+  padding-bottom: 30px;
+}
+@media screen and (max-width: 780px) {
+  .season-6 .container .noidung-6 {
+    padding-top: 50px;
+  }
+  .season-6 .container .noidung-6 .button-2 button {
+    margin-bottom: 50px;
+  }
+  .season-6 .container .noidung-6 .row {
+    overflow-x: auto;
+  }
+  .season-6 .container .noidung-6 .cover-col-4 {
+    padding-left: 10px;
+    padding-right: 10px;
+    min-width: 780px;
+  }
+}
+/* end season 6 */
+/* season 7 */
+.season-7 .container {
+  padding-bottom: 10px;
+  border-bottom: 2px solid #a9a6a693;
+}
+.season-7 .container .row {
+  display: flex;
+  justify-content: space-between;
+}
+.season-7 .container .row .col-6 {
+  max-width: 49%;
+}
+.season-7 .container .row .left {
+  padding: 0;
+}
+.season-7 .container .row .left img {
+  width: 100%;
+}
+.season-7 .container .row .right {
+  padding: 131px 0px 0px 42px;
+  border-top: 2px solid #a9a6a693;
+}
+.season-7 .container .row .right h3 {
+  margin-bottom: 50px;
+}
+.season-7 .container .row .right p {
+  margin-bottom: 10px;
+}
+.season-7 .container .row .right p:first-of-type {
+  font-size: 20px;
+}
+@media screen and (max-width: 1000px) {
+  .season-7 .container .row .col-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .season-7 .container .row .left {
+    padding: 0 20px 50px 20px;
+  }
+  .season-7 .container .row .right {
+    padding: 90px 10px 200px 10px;
+  }
+  .season-7 .container .row .right p {
+    display: inline;
+    margin-right: 10px;
+  }
+}
+@media screen and (max-width: 500px) {
+  .season-7 .container .row .left img {
+    height: 500px;
+  }
+}
+/* end season 7 */
+/* season 8 */
+.season-8 .container {
+  padding: 80px 0 80px 0;
+}
+.season-8 .container .noidung-8 {
+  display: flex;
+  justify-content: space-between;
+}
+.season-8 .container .noidung-8 h2 {
+  font-size: 50px;
+}
+@media screen and (max-width: 1000px) {
+  .season-8 .container .noidung-8 h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+  }
+}
+@media screen and (max-width: 800px) {
+  .season-8 .container .noidung-8 {
+    padding-left: 10px;
+    padding-right: 10px;
+    flex-direction: column;
+  }
+  @media screen and (max-width: 350px) {
+    .season-8 .container .noidung-8 h2 {
+      font-size: 30px;
+    }
+  }
+}
+
+/* end season 8*/
+/* season 9 */
+.season-9 .container .row {
+  display: flex;
+  justify-content: space-between;
+}
+.season-9 .container .row .cover-col-4 {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.season-9 .container .row .cover-col-12 {
+  margin-bottom: 40px;
+  margin-top: 80px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.season-9 .container .row .col-4 {
+  padding: 0px;
+  max-width: 32.333333%;
+  border-top: 2px solid #a9a6a693;
+}
+.season-9 .container .row .col-4 p:first-of-type {
+  font-size: 70px;
+  color: var(--color-text-1);
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+.season-9 .container .row .col-4 p:nth-of-type(2) {
+}
+.season-9 .container .row .col-4 p:last-of-type {
+  color: var(--color-text-1);
+}
+.season-9 .container .row .col-12 {
+  height: 650px;
+}
+.season-9 .container .row .col-12 img {
+  width: 100%;
+  height: 100%;
+  border-radius: 40px;
+}
+@media screen and (max-width: 1200px) {
+  .season-9 .container .row .cover-col-12 {
+    overflow-x: auto;
+    margin-bottom: 40px;
+  }
+  .season-9 .container .row .col-12 {
+    min-width: 1200px;
+  }
+  .season-9 .container .row .col-12 img {
+    height: 650px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .season-9 .container .row .row-overflow {
+    overflow-x: auto;
+  }
+
+  .season-9 .container .row .cover-col-4 {
+    padding-left: 10px;
+    padding-right: 10px;
+    min-width: 800px;
+  }
+  .season-9 .container .row .col-12 {
+    height: 501px;
+  }
+  .season-9 .container .row .col-12 img {
+    height: 500px;
+  }
+}
+
+/* end season 9 */
+/* season 10 */
+.season-10 .container {
+  border-top: 2px solid #a9a6a693;
+  border-bottom: 2px solid #a9a6a693;
+}
+.season-10 .container .noidung-10 {
+  text-align: center;
+  padding: 80px 0 80px 0;
+}
+.season-10 .container .noidung-10 h2 {
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+.season-10 .container .noidung-10 p {
+  color: var(--color-text-1);
+  margin-bottom: 50px;
+}
+.season-10 .container .noidung-10 .button-1 button {
+  width: 80%;
+}
+.season-10 .container .noidung-10 .hidde {
+  display: block;
+}
+@media screen and (max-width: 800px) {
+  .season-10 .container .noidung-10 .button-1 button {
+    width: 100%;
+  }
+}
+/* end season 10 */
+/* footer */
+footer .footer {
+  margin-bottom: 40px;
+}
+footer .footer .container .row .top ul {
+  display: flex;
+  margin-top: 40px;
+}
+footer .footer .container .row .top ul li {
+  margin-right: 20px;
+}
+footer .footer .container .row .bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+footer .footer .container .row .bottom .footer-img {
+  display: flex;
+}
+footer .footer .container .row .bottom .footer-img img {
+  margin-right: 40px;
+}
+footer .footer .container .row .bottom .pre,
+footer .footer .container .row .bottom .p {
+  display: flex;
+  flex-direction: column-reverse;
+}
+footer .footer .container .row .bottom .pre pre,
+footer .footer .container .row .bottom .p p {
+  margin: 0;
+}
+@media screen and (max-width: 800px) {
+  footer .footer .container .row {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  footer .footer .container .row .top ul {
+    flex-direction: column;
+  }
+  footer .footer .container .row .top ul li {
+    margin-bottom: 30px;
+  }
+  footer .footer .container .row .bottom .footer-img img {
+    margin-right: 20px;
+  }
+  footer .footer .container .row .bottom .p p {
+    font-size: 13px;
+  }
+}
+
+/* end footer */
